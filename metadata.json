@@ -1,0 +1,6 @@
+{
+  "name": "TrustVault",
+  "description": "Server-enforced confidential document sharing with immediate revocation, strict permission levels, and a tamper-evident hash-chained audit trail.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
